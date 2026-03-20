@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | myhomepage</title>
+  <meta name="description" content="20232322_한승훈 캡스톤디자인과제 문의 페이지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"></span>
+        <span>myhomepage</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/login.html" class="nav-ghost">Admin</a>
+      </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="테마 전환">Night Mode</button>
+    </header>
+
+    <main class="page-main">
+      <section class="page-hero reveal">
+        <p class="eyebrow">Contact Desk</p>
+        <h1>문의 접수</h1>
+        <p>
+          서비스 문의, 캡스톤디자인 과제 관련 연락, 관리자 기능 확장 요청을 받을 수 있는 샘플 화면입니다.
+          상용 사이트의 문의 폼처럼 간결한 문구와 레이아웃으로 정리했습니다.
+        </p>
+      </section>
+
+      <section class="contact-layout">
+        <article class="glass-card reveal">
+          <h2>연락처 정보</h2>
+          <p class="contact-copy">
+            아래 정보는 데모용으로 배치한 예시입니다. 실제 운영 시 메일 수신, DB 저장, 관리자 알림 기능을 연결할 수 있습니다.
+          </p>
+          <div class="contact-info">
+            <p><strong>Project</strong> 20232322_한승훈_캡스톤디자인과제</p>
+            <p><strong>Email</strong> admin@myhomepage.dev</p>
+            <p><strong>Office</strong> Seoul, Republic of Korea</p>
+          </div>
+        </article>
+
+        <form class="glass-card contact-form reveal" data-demo-form>
+          <label>
+            <span>성함</span>
+            <input type="text" name="name" placeholder="홍길동" required>
+          </label>
+          <label>
+            <span>이메일</span>
+            <input type="email" name="email" placeholder="sample@email.com" required>
+          </label>
+          <label>
+            <span>문의 내용</span>
+            <textarea name="message" rows="5" placeholder="문의하실 내용을 입력해 주세요." required></textarea>
+          </label>
+          <button type="submit" class="button button-primary">문의 등록</button>
+          <p class="form-feedback" data-form-feedback aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="footer-banner reveal">
+        <p>20232322_한승훈_캡스톤디자인과제</p>
+        <span>Contact Page Sample</span>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

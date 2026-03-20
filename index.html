@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>myhomepage</title>
+  <meta name="description" content="20232322_한승훈 캡스톤디자인과제 홈페이지 메인">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <span class="brand-mark"></span>
+        <span>myhomepage</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="admin/login.html" class="nav-ghost">Admin</a>
+      </nav>
+      <button type="button" class="theme-toggle" data-theme-toggle aria-label="테마 전환">Night Mode</button>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">20232322_한승훈_캡스톤디자인과제</p>
+          <h1>myhomepage</h1>
+          <p class="hero-owner">20232322_한승훈</p>
+          <p class="hero-text">
+            과제 제출용 메인 홈페이지와 관리자 화면을 한 번에 보여주는 프로젝트입니다.
+            첫 화면은 깔끔하게, 관리자 영역은 실제 운영 페이지처럼 보이도록 구성했습니다.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="about.html">서비스 소개 보기</a>
+            <a class="button button-secondary" href="admin/login.html">관리자 페이지 이동</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="glass-card floating-card">
+            <span class="card-label">Project Summary</span>
+            <strong>관리 기능 포함 홈페이지</strong>
+            <p>공개 페이지와 관리자 페이지를 분리하고 공용 CSS, JS로 연결했습니다.</p>
+            <p class="project-tag">20232322_한승훈_캡스톤디자인과제</p>
+          </div>
+
+          <div class="metrics-grid">
+            <article class="metric glass-card reveal">
+              <span>Site Pages</span>
+              <strong>5</strong>
+              <p>홈, 소개, 문의, 관리자 로그인, 대시보드</p>
+            </article>
+            <article class="metric glass-card reveal">
+              <span>Theme</span>
+              <strong>Dual</strong>
+              <p>라이트 모드와 나이트 모드 지원</p>
+            </article>
+            <article class="metric glass-card reveal">
+              <span>Admin</span>
+              <strong>Ready</strong>
+              <p>운영 현황, 문의 목록, 작업 현황 표시</p>
+            </article>
+            <article class="metric glass-card reveal">
+              <span>Assets</span>
+              <strong>Shared</strong>
+              <p>공용 CSS와 JS 파일로 유지보수 가능</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-strip reveal">
+        <article>
+          <p class="eyebrow">Overview</p>
+          <h2>과제용 홈페이지지만 실제 서비스 화면처럼 정리한 구조</h2>
+        </article>
+        <article>
+          <p>
+            메인 페이지에서는 프로젝트 정보를 바로 보여주고, 관리자 로그인과 대시보드에서는
+            운영자 전용 화면처럼 보이는 카드, 목록, 통계 표현을 배치했습니다.
+          </p>
+        </article>
+      </section>
+
+      <section class="showcase">
+        <article class="showcase-card reveal">
+          <span class="pill">Main</span>
+          <h3>과제 제출용 첫 화면</h3>
+          <p>학번과 이름을 전면에 배치하고, 프로젝트 목적과 페이지 구성을 한눈에 보여줍니다.</p>
+        </article>
+        <article class="showcase-card reveal">
+          <span class="pill">Pages</span>
+          <h3>소개 및 문의 화면</h3>
+          <p>서비스 설명, 프로젝트 범위, 문의 접수 UI를 상용 사이트 문구 스타일로 정리했습니다.</p>
+        </article>
+        <article class="showcase-card reveal">
+          <span class="pill">Admin</span>
+          <h3>관리자 콘솔 진입</h3>
+          <p>로그인과 대시보드를 따로 두어 백오피스 화면처럼 구분되는 흐름을 만들었습니다.</p>
+        </article>
+      </section>
+
+      <section class="footer-banner reveal">
+        <p>20232322_한승훈_캡스톤디자인과제</p>
+        <span>Frontend + Admin UI Project</span>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

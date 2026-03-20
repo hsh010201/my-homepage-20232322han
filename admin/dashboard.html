@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | myhomepage</title>
+  <meta name="description" content="관리자 대시보드 페이지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="admin-dashboard" class="admin-dashboard-body">
+  <div class="dashboard-shell">
+    <aside class="dashboard-sidebar">
+      <a class="brand brand-light" href="../index.html">
+        <span class="brand-mark"></span>
+        <span>myhomepage</span>
+      </a>
+      <p class="sidebar-caption">20232322_한승훈_캡스톤디자인과제</p>
+      <nav class="dashboard-nav">
+        <a class="is-active" href="dashboard.html">대시보드</a>
+        <a href="../index.html">메인 페이지</a>
+        <a href="../contact.html">문의 페이지</a>
+        <a href="login.html">로그아웃</a>
+      </nav>
+      <button type="button" class="theme-toggle wide" data-theme-toggle aria-label="테마 전환">Night Mode</button>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="dashboard-header reveal">
+        <div>
+          <p class="eyebrow">Admin Console</p>
+          <h1>관리자 대시보드</h1>
+          <p class="dashboard-subtitle">사이트 운영 현황, 문의 접수, 작업 예정 항목을 한 화면에서 확인할 수 있습니다.</p>
+        </div>
+        <div class="status-badge">정상 운영 중</div>
+      </header>
+
+      <section class="dashboard-stats">
+        <article class="dashboard-card reveal">
+          <span>오늘 방문 수</span>
+          <strong>1,284</strong>
+          <p>메인 페이지 포함 전체 유입</p>
+        </article>
+        <article class="dashboard-card reveal">
+          <span>신규 문의</span>
+          <strong>18</strong>
+          <p>확인 대기 문의 건수</p>
+        </article>
+        <article class="dashboard-card reveal">
+          <span>처리 예정 작업</span>
+          <strong>07</strong>
+          <p>콘텐츠 수정 및 응답 예약</p>
+        </article>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="dashboard-card large reveal">
+          <h2>운영 지표</h2>
+          <div class="bars">
+            <div><span>메인 페이지 완성도</span><b style="width: 91%;"></b></div>
+            <div><span>문의 응답 준비도</span><b style="width: 76%;"></b></div>
+            <div><span>관리자 화면 구성도</span><b style="width: 84%;"></b></div>
+          </div>
+
+          <div class="quick-actions">
+            <button type="button" class="mini-button">공지 등록</button>
+            <button type="button" class="mini-button">문의 내역 확인</button>
+            <button type="button" class="mini-button">대시보드 새로고침</button>
+          </div>
+        </article>
+
+        <article class="dashboard-card reveal">
+          <h2>최근 활동</h2>
+          <ul class="activity-list">
+            <li>문의 접수 화면에서 신규 메시지 등록 테스트 완료</li>
+            <li>메인 페이지에 20232322_한승훈 정보 반영</li>
+            <li>Night Mode 전환 기능이 전체 페이지에 적용됨</li>
+          </ul>
+        </article>
+
+        <article class="dashboard-card reveal">
+          <h2>관리 메모</h2>
+          <ul class="activity-list">
+            <li>실제 로그인 인증 API 연동 예정</li>
+            <li>문의 폼 데이터 저장 기능 추가 가능</li>
+            <li>공지사항 CRUD 페이지 확장 가능</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="admin-table-card dashboard-card reveal">
+        <div class="table-head">
+          <h2>문의 접수 현황</h2>
+          <span class="table-caption">20232322_한승훈_캡스톤디자인과제</span>
+        </div>
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>접수 번호</th>
+              <th>이름</th>
+              <th>유형</th>
+              <th>상태</th>
+              <th>접수 시간</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#001</td>
+              <td>김민수</td>
+              <td>일반 문의</td>
+              <td><span class="status-chip pending">대기</span></td>
+              <td>09:10</td>
+            </tr>
+            <tr>
+              <td>#002</td>
+              <td>이서연</td>
+              <td>기능 제안</td>
+              <td><span class="status-chip progress">처리중</span></td>
+              <td>10:45</td>
+            </tr>
+            <tr>
+              <td>#003</td>
+              <td>박준호</td>
+              <td>관리자 문의</td>
+              <td><span class="status-chip done">완료</span></td>
+              <td>13:20</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
